@@ -1,0 +1,58 @@
+
+body {
+    background-color: #5c1818;
+    color: rgb(146, 78, 255);
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #6632ff;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+p {
+    font-size: 18px;
+}
+
+/* Magic 8 Ball */
+.ball {
+    background-color: black;
+    width: 380px;
+    height: 380px;
+    border-radius: 50%;
+    border: 8px solid #9e9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Answer Circle */
+.answer-circle {
+    background-color: #ffffff;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid #555;
+}
+
+#answer {
+    color: #000000;
+    font-size: 62px;
+    text-align: center;
+    margin: 0;
+}
+
+/* Question Box */
+input {
+    max-width: 350px;
+    padding: 12px !important;
+}
+
+/* Button */
+button {
+    padding: 12px 25px !important;
+}
